@@ -9,6 +9,7 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
+    "test:copy": "node scripts/test-social-proof-copy.mjs",
     "test:routing": "node scripts/test-spa-routing.mjs"
   },
   "dependencies": {

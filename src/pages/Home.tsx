@@ -637,7 +637,7 @@ export default function Home() {
               What Our Clients Say
             </p>
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">
-              Trusted by 250+ clients
+              Trusted by 500+ users
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Feedback from legal teams and businesses across Europe who use Specter daily.
@@ -676,7 +676,7 @@ export default function Home() {
               </div>
               <div className="lg:col-span-3 space-y-6">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  With 250+ clients across Europe, Specter has built a track record of delivering legal AI 
+                  With more than 500 users across Europe, Specter has built a track record of delivering legal AI
                   that professionals trust. We've helped businesses navigate employment contracts, vendor agreements, 
                   compliance requirements, and complex regulatory questions.
                 </p>
@@ -826,7 +826,7 @@ export default function Home() {
               See Specter on your real work
             </h2>
             <p className="text-lg text-muted-foreground mb-4 max-w-2xl mx-auto">
-              Join 250+ organizations that trust Specter for legal intelligence.
+              Join 500+ users who trust Specter for legal intelligence.
               30–60 day paid pilots with defined scope and measurable outcomes.
             </p>
             <p className="text-sm text-muted-foreground/70 mb-8">
@@ -872,4 +872,3 @@ export default function Home() {
     </div>
   );
 }
-

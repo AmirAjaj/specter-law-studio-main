@@ -37,7 +37,7 @@ const founders = [
 
 const milestones = [
   { year: "2024 Q4", event: "Foundation", desc: "Built the first version of Specter for German legal market", position: "top" },
-  { year: "2025 Q2", event: "Beta Phase", desc: "Reached 250+ satisfied clients across European markets", position: "bottom" },
+  { year: "2025 Q2", event: "Beta Phase", desc: "Reached more than 500 users across European markets", position: "bottom" },
   { year: "2025 Q3", event: "Cortex Agent Launch", desc: "Launched advanced multi-step reasoning agent", position: "top" },
   { year: "2026 Q1", event: "US Expansion", desc: "Now accepting pilot programs for US-based enterprises", position: "bottom", flag: true },
 ] as const;
@@ -153,8 +153,8 @@ export default function About() {
         <div className="container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-4xl md:text-5xl font-bold mb-2">250+</div>
-              <div className="text-sm text-muted-foreground">Clients Served</div>
+              <div className="text-4xl md:text-5xl font-bold mb-2">500+</div>
+              <div className="text-sm text-muted-foreground">Users</div>
             </div>
             <div>
               <div className="text-4xl md:text-5xl font-bold mb-2">10+</div>
@@ -279,7 +279,7 @@ export default function About() {
                 From Germany to the US
               </h2>
               <p className="text-lg text-muted-foreground">
-                Specter was built and proven in the European legal market, serving 250+ clients with
+                Specter was built and proven in the European legal market, serving more than 500 users with
                 professional-grade legal AI.
               </p>
             </div>
@@ -602,5 +602,4 @@ export default function About() {
     </Layout>
   );
 }
-
 
